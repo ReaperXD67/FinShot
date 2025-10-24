@@ -39,13 +39,18 @@ app.use(
         return callback(null, true);
       }
       
-      // Allow Vercel domains
-      if (origin.includes('vercel.app')) {
+      // Allow Vercel domains (more permissive)
+      if (origin.includes('vercel.app') || origin.includes('fin-shot.vercel.app')) {
         return callback(null, true);
       }
       
       // Allow the configured frontend origin
       if (origin === Env.FRONTEND_ORIGIN) {
+        return callback(null, true);
+      }
+      
+      // For development, allow all origins (remove in production)
+      if (Env.NODE_ENV === 'development') {
         return callback(null, true);
       }
       
