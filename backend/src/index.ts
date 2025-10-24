@@ -39,6 +39,11 @@ app.use(
         return callback(null, true);
       }
       
+      // Allow Vercel domains
+      if (origin.includes('vercel.app')) {
+        return callback(null, true);
+      }
+      
       // Allow the configured frontend origin
       if (origin === Env.FRONTEND_ORIGIN) {
         return callback(null, true);
