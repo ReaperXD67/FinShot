@@ -1,4 +1,8 @@
-# Finora
+<div align="center">
+
+![Finora — animated project overview](./docs/assets/readme/finshot-hero.svg)
+
+</div>
 
 [![MongoDB](https://img.shields.io/badge/data-MongoDB-47a248?logo=mongodb&logoColor=white)](./backend)
 [![Express](https://img.shields.io/badge/API-Express_5-111827?logo=express)](./backend)
